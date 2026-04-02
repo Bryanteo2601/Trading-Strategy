@@ -1,0 +1,22 @@
+# API keys — never commit these
+.env
+*.env
+
+# Logs
+*.log
+
+# Position state (local only, not shared)
+pca_positions.json
+positions.json
+pairs_positions.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# IDE
+.claude/
